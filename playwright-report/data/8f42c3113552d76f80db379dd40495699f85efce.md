@@ -1,0 +1,777 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - paragraph [ref=e7]: This is a staged site for OzStickerPrinting
+  - banner [ref=e12]:
+    - generic [ref=e15]:
+      - generic [ref=e17]:
+        - link "Latest News" [ref=e18] [cursor=pointer]:
+          - /url: /user-guide/latest-news
+        - link "16/10/2025 Spooky Sticker Sale 2025" [ref=e19] [cursor=pointer]:
+          - /url: /user-guide/latest-news/spooky-sticker-sale-10-16
+      - list [ref=e21]:
+        - listitem
+        - listitem [ref=e22]:
+          - link "My Account" [ref=e25] [cursor=pointer]:
+            - /url: javascript://;
+        - listitem [ref=e26]:
+          - link "0" [ref=e27] [cursor=pointer]:
+            - /url: javascript://;
+            - generic [ref=e29]: "0"
+    - checkbox "Enable Menu" [ref=e30]
+    - generic [ref=e33]:
+      - link "OzStickerPrinting" [ref=e35] [cursor=pointer]:
+        - /url: /
+        - img "OzStickerPrinting" [ref=e36]
+      - navigation [ref=e40]:
+        - link "STICKERS" [ref=e41] [cursor=pointer]:
+          - /url: javascript:;
+        - link "BUSINESS CARD" [ref=e42] [cursor=pointer]:
+          - /url: javascript:;
+        - link "GET SAMPLES" [ref=e43] [cursor=pointer]:
+          - /url: /sample-pack
+        - link "Search" [ref=e45] [cursor=pointer]:
+          - /url: javascript://;
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - paragraph [ref=e49]: Register
+        - link "Close Modal" [ref=e50] [cursor=pointer]:
+          - /url: javascript:;
+          - img "close" [ref=e51]
+      - navigation [ref=e54]:
+        - list [ref=e55]:
+          - listitem [ref=e56]:
+            - link "SIGN IN" [ref=e57] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=e58]:
+            - link "REGISTER" [ref=e59] [cursor=pointer]:
+              - /url: javascript:;
+  - generic [ref=e60]:
+    - generic [ref=e61]:
+      - generic [ref=e62]:
+        - generic:
+          - figure [ref=e63]:
+            - img "6wH8PQrn7b.webp" [ref=e64]
+            - generic [ref=e68]:
+              - paragraph [ref=e69]: Spring Sticker Fest
+              - paragraph [ref=e70]:
+                - generic [ref=e71]: up to 10% OFF
+                - generic [ref=e72]: on All Stickers and Decals
+              - link "See Details" [ref=e73] [cursor=pointer]:
+                - /url: /user-guide/latest-news/spring-sticker-fest-09-2025
+              - generic [ref=e74]:
+                - img "Hot deal" [ref=e75]
+                - paragraph [ref=e76]: "Limited Time Offer: September 22 - 26, 2025"
+          - figure [ref=e77]:
+            - generic [ref=e81]:
+              - heading "Price Down on Selected Sizes Art Paper Stickers" [level=2] [ref=e82]:
+                - text: Price Down on Selected Sizes
+                - generic [ref=e83]: Art Paper Stickers
+              - paragraph [ref=e84]: Starts at $37.00
+              - paragraph [ref=e85]: Normally $52.00. Free Shipping
+              - link "Shop Now" [ref=e86] [cursor=pointer]:
+                - /url: /stickers/paper?featured=art-paper-stickers-promo
+              - paragraph [ref=e87]: Hurry! Limited time only.
+              - paragraph [ref=e88]
+        - generic [ref=e89]:
+          - link "Previous Slide" [ref=e90] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - link "Next Slide" [ref=e91] [cursor=pointer]:
+            - /url: javascript:void(0)
+        - generic [ref=e92]:
+          - link [ref=e93] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - link [ref=e94] [cursor=pointer]:
+            - /url: javascript:void(0)
+      - generic [ref=e97]:
+        - figure "Lowest Price Guarantee We'll Beat the Price by 10%" [ref=e99]:
+          - img "Lowest Price" [ref=e100]
+          - generic [ref=e101]:
+            - paragraph [ref=e102]: Lowest Price Guarantee
+            - paragraph [ref=e103]: We'll Beat the Price by 10%
+        - figure "Free Shipping Australia Wide On Selected Products" [ref=e105]:
+          - img "Free Shipping SG Wide" [ref=e106]
+          - generic [ref=e107]:
+            - paragraph [ref=e108]: Free Shipping Australia Wide
+            - paragraph [ref=e109]: On Selected Products
+        - figure "Fast Turnaround Time We Specialise in Urgent Printing" [ref=e111]:
+          - img "Fast Turnaround Time" [ref=e112]
+          - generic [ref=e113]:
+            - paragraph [ref=e114]: Fast Turnaround Time
+            - paragraph [ref=e115]: We Specialise in Urgent Printing
+    - main [ref=e116]:
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - heading "Custom Stickers Made for You" [level=1] [ref=e120]
+          - paragraph [ref=e121]:
+            - generic [ref=e122]: Custom stickers with bold designs, premium quality, quick turnaround, and free shipping across Australia.
+            - generic [ref=e123]: Easily create stickers in any shape, size, or quantity for your business, brand, or creative projects.
+          - generic [ref=e124]:
+            - paragraph [ref=e125]: "4.6"
+            - figure [ref=e126]:
+              - img "Star 1" [ref=e127]
+              - img "Star 2" [ref=e128]
+              - img "Star 3" [ref=e129]
+              - img "Star 4" [ref=e130]
+              - img "Star 5" [ref=e131]
+            - generic [ref=e132]:
+              - img "trustpilot reviews" [ref=e133]
+              - img "google reviews" [ref=e134]
+              - img "facebook reviews" [ref=e135]
+              - img "truelocal reviews" [ref=e136]
+              - img "productreview reviews" [ref=e137]
+            - link "Read our reviews" [ref=e138] [cursor=pointer]:
+              - /url: /#reviews
+        - heading "Shop by Material" [level=2] [ref=e139]
+        - generic [ref=e140]:
+          - link "Paper Stickers Popular Affordable and versatile paper stickers, available in a variety of finishes. Ideal for product labels, promotions, or personalised stickers for gifts. $15.00" [ref=e141] [cursor=pointer]:
+            - /url: /stickers/paper?featured=1
+            - figure "Paper Stickers Popular Affordable and versatile paper stickers, available in a variety of finishes. Ideal for product labels, promotions, or personalised stickers for gifts. $15.00" [ref=e142]:
+              - img "Paper Stickers" [ref=e143]
+              - generic [ref=e144]:
+                - heading "Paper Stickers Popular" [level=3] [ref=e145]:
+                  - text: Paper Stickers
+                  - emphasis [ref=e146]: Popular
+                - paragraph [ref=e147]: Affordable and versatile paper stickers, available in a variety of finishes. Ideal for product labels, promotions, or personalised stickers for gifts.
+                - generic [ref=e148]: $15.00
+          - link "Vinyl Stickers Waterproof Durable, waterproof, tear-proof, and resistant to fading and weather, ideal for both indoor and outdoor use. Perfect for products, bottles, laptops, vehicles, and any surface exposed to the elements, with a strong adhesive that lasts. $17.00" [ref=e149] [cursor=pointer]:
+            - /url: /stickers/vinyl?featured=1
+            - figure "Vinyl Stickers Waterproof Durable, waterproof, tear-proof, and resistant to fading and weather, ideal for both indoor and outdoor use. Perfect for products, bottles, laptops, vehicles, and any surface exposed to the elements, with a strong adhesive that lasts. $17.00" [ref=e150]:
+              - img "Vinyl Stickers" [ref=e151]
+              - generic [ref=e152]:
+                - heading "Vinyl Stickers Waterproof" [level=3] [ref=e153]:
+                  - text: Vinyl Stickers
+                  - emphasis [ref=e154]: Waterproof
+                - paragraph [ref=e155]: Durable, waterproof, tear-proof, and resistant to fading and weather, ideal for both indoor and outdoor use. Perfect for products, bottles, laptops, vehicles, and any surface exposed to the elements, with a strong adhesive that lasts.
+                - generic [ref=e156]: $17.00
+          - link "Special Stickers Upgrade your packaging with premium options like foil, hologram, embossed, and dome stickers. These special finishes help your custom stickers stand out. $22.00" [ref=e157] [cursor=pointer]:
+            - /url: /stickers/special?featured=1
+            - figure "Special Stickers Upgrade your packaging with premium options like foil, hologram, embossed, and dome stickers. These special finishes help your custom stickers stand out. $22.00" [ref=e158]:
+              - img "Special Stickers" [ref=e159]
+              - generic [ref=e160]:
+                - heading "Special Stickers" [level=3] [ref=e161]
+                - paragraph [ref=e162]: Upgrade your packaging with premium options like foil, hologram, embossed, and dome stickers. These special finishes help your custom stickers stand out.
+                - generic [ref=e163]: $22.00
+        - heading "Shop by Supply" [level=2] [ref=e164]
+        - generic [ref=e165]:
+          - link "Die Cut Stickers Popular Custom-cut to any shape with no extra backing, die-cut stickers are great for logos, brand icons, and unique designs. Square and rectangle options available at low prices. $17.00" [ref=e166] [cursor=pointer]:
+            - /url: /stickers/die-cut?featured=1
+            - figure "Die Cut Stickers Popular Custom-cut to any shape with no extra backing, die-cut stickers are great for logos, brand icons, and unique designs. Square and rectangle options available at low prices. $17.00" [ref=e167]:
+              - img "Die Cut Stickers" [ref=e168]
+              - generic [ref=e169]:
+                - heading "Die Cut Stickers Popular" [level=3] [ref=e170]:
+                  - text: Die Cut Stickers
+                  - emphasis [ref=e171]: Popular
+                - paragraph [ref=e172]: Custom-cut to any shape with no extra backing, die-cut stickers are great for logos, brand icons, and unique designs. Square and rectangle options available at low prices.
+                - generic [ref=e173]: $17.00
+          - link "Kiss Cut Stickers For easy-peel application and flexible shapes, kiss cut stickers are perfect for bulk orders and quick distribution. $21.00" [ref=e174] [cursor=pointer]:
+            - /url: /stickers/kiss-cut?featured=1
+            - figure "Kiss Cut Stickers For easy-peel application and flexible shapes, kiss cut stickers are perfect for bulk orders and quick distribution. $21.00" [ref=e175]:
+              - img "Kiss Cut Stickers" [ref=e176]
+              - generic [ref=e177]:
+                - heading "Kiss Cut Stickers" [level=3] [ref=e178]
+                - paragraph [ref=e179]: For easy-peel application and flexible shapes, kiss cut stickers are perfect for bulk orders and quick distribution.
+                - generic [ref=e180]: $21.00
+          - link "Sticker Sheets Print multiple designs or sticker shapes on one sheet. Ideal for small runs, promotional sets, and personalised stickers. $50.00" [ref=e181] [cursor=pointer]:
+            - /url: /stickers/sheet?featured=1
+            - figure "Sticker Sheets Print multiple designs or sticker shapes on one sheet. Ideal for small runs, promotional sets, and personalised stickers. $50.00" [ref=e182]:
+              - img "Sticker Sheets" [ref=e183]
+              - generic [ref=e184]:
+                - heading "Sticker Sheets" [level=3] [ref=e185]
+                - paragraph [ref=e186]: Print multiple designs or sticker shapes on one sheet. Ideal for small runs, promotional sets, and personalised stickers.
+                - generic [ref=e187]: $50.00
+          - link "Roll Stickers Efficient and professional, roll stickers are perfect for product labelling and packaging. Use with dispensers for fast, consistent application. $15.00" [ref=e188] [cursor=pointer]:
+            - /url: /stickers/roll?featured=1
+            - figure "Roll Stickers Efficient and professional, roll stickers are perfect for product labelling and packaging. Use with dispensers for fast, consistent application. $15.00" [ref=e189]:
+              - img "Roll Stickers" [ref=e190]
+              - generic [ref=e191]:
+                - heading "Roll Stickers" [level=3] [ref=e192]
+                - paragraph [ref=e193]: Efficient and professional, roll stickers are perfect for product labelling and packaging. Use with dispensers for fast, consistent application.
+                - generic [ref=e194]: $15.00
+    - generic [ref=e195]:
+      - generic [ref=e196]:
+        - article [ref=e197]:
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - heading "Custom Sticker Printing Experts for Brands & Creators" [level=2] [ref=e202]:
+                - emphasis [ref=e203]: Custom Sticker
+                - text: Printing Experts for Brands & Creators
+              - generic [ref=e204]:
+                - paragraph [ref=e205]: Whether you’re running a small business, managing a large enterprise, or creating personalised merch as an artist, OzStickerPrinting makes it easy to order high-quality custom stickers. We provide fast, affordable, and reliable sticker printing for brands, events, and creatives of all kinds, backed by free proofing, fast turnaround, and free delivery Australia-wide on selected products.
+                - paragraph [ref=e206]: We offer a wide range of materials, including premium vinyl for long-lasting use and paper stickers for budget-friendly projects, available in any shape, size, or quantity to suit your needs. Each sticker is precision-cut for a clean, professional look that elevates your packaging, promotional giveaways, or branded merchandise.
+                - paragraph [ref=e207]: From custom product labels and event marketing stickers to personalised branding materials, we help you create stickers that connect with your audience and leave a lasting impression. With us, sticker printing isn’t just about decoration—it’s about making your message stick.
+            - figure [ref=e208]:
+              - img "Video Thumbnail" [ref=e209]
+              - link "Play video" [ref=e210] [cursor=pointer]:
+                - /url: javascript:;
+        - generic [ref=e213]:
+          - generic [ref=e214]:
+            - heading "Reliable Sticker Printing Services" [level=2] [ref=e215]
+            - paragraph [ref=e216]: We’re committed to delivering high-quality, affordable sticker printing in Australia. Whether you run a small business or large enterprise, OzStickerPrinting makes it easy to print custom stickers online with confidence.
+            - figure [ref=e217]:
+              - link "Hockey NSW Uses Stickers to Wear or Stick on Equipment for Their Young Players":
+                - /url: /success-stories/hockey-nsw-uses-stickers-to-wear-or-stick-on-equipment-for-their-young-players
+                - img "Hockey NSW Uses Stickers to Wear or Stick on Equipment for Their Young Players"
+              - link "Branding with Sticker Label is the Way to Miller Finance Customers’ Heart":
+                - /url: /success-stories/branding-with-sticker-label-is-the-way-to-miller-finance-customers-heart
+                - img "Branding with Sticker Label is the Way to Miller Finance Customers’ Heart"
+            - link "View All Stories" [ref=e218] [cursor=pointer]:
+              - /url: /success-stories
+          - generic [ref=e220]:
+            - generic [ref=e221]:
+              - figure "How Art Paper Stickers Transform New Mama Kit's Journal for Gift Hamper How OzStickerPrinting eased the operation and enhanced the packaging." [ref=e222]:
+                - img "newmamakit-header-stickers" [ref=e223]
+                - generic [ref=e224]:
+                  - heading "How Art Paper Stickers Transform New Mama Kit's Journal for Gift Hamper" [level=3] [ref=e225]
+                  - paragraph [ref=e226]: How OzStickerPrinting eased the operation and enhanced the packaging.
+              - link "Read Full Story" [ref=e227] [cursor=pointer]:
+                - /url: /success-stories/how-art-paper-stickers-transform-new-mama-kits-journal
+                - generic [ref=e228]: Read Full Story
+            - generic [ref=e229]:
+              - figure "Why Custom Stickers are Helpful to Veganyumm's Product Packaging A simple sticker opens up a wider marketing campaign strategy." [ref=e230]:
+                - img "Veganyumm Custom Header Stickers" [ref=e231]
+                - generic [ref=e232]:
+                  - heading "Why Custom Stickers are Helpful to Veganyumm's Product Packaging" [level=3] [ref=e233]
+                  - paragraph [ref=e234]: A simple sticker opens up a wider marketing campaign strategy.
+              - link "Read Full Story" [ref=e235] [cursor=pointer]:
+                - /url: /success-stories/custom-stickers-are-helpful-to-veganyumms-product-packaging
+                - generic [ref=e236]: Read Full Story
+      - generic [ref=e237]:
+        - generic [ref=e241]:
+          - generic [ref=e242]:
+            - heading "On Social" [level=2] [ref=e243]
+            - list [ref=e244]:
+              - listitem [ref=e245]:
+                - link "Reviews" [ref=e246] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=e247]:
+                - link "Instagram" [ref=e248] [cursor=pointer]:
+                  - /url: javascript:;
+          - generic [ref=e249]:
+            - generic [ref=e252]:
+              - generic [ref=e253]:
+                - link "5 out of 5 stars This is just a test Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Reviewed on Truelocal [TEST] TrueLocal 1 year ago" [ref=e254] [cursor=pointer]:
+                  - /url: test
+                  - img "5 out of 5 stars" [ref=e255]
+                  - heading "This is just a test" [level=3] [ref=e256]
+                  - paragraph [ref=e257]: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                  - generic [ref=e258]:
+                    - generic [ref=e259]:
+                      - figure [ref=e260]:
+                        - img "Profile photo of [TEST] TrueLocal"
+                      - img "Reviewed on Truelocal" [ref=e261]
+                    - paragraph [ref=e262]:
+                      - text: "[TEST] TrueLocal"
+                      - generic [ref=e263]: 1 year ago
+                - link "5 out of 5 stars TL TL Reviewed on Truelocal TL 1 year ago" [ref=e264] [cursor=pointer]:
+                  - /url: TL
+                  - img "5 out of 5 stars" [ref=e265]
+                  - heading "TL" [level=3] [ref=e266]
+                  - paragraph [ref=e267]: TL
+                  - generic [ref=e268]:
+                    - generic [ref=e269]:
+                      - figure [ref=e270]:
+                        - img "Profile photo of TL"
+                      - img "Reviewed on Truelocal" [ref=e271]
+                    - paragraph [ref=e272]:
+                      - text: TL
+                      - generic [ref=e273]: 1 year ago
+                - link "5 out of 5 stars This is just a test Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Reviewed on Product Review [TEST] Product Review 1 year ago" [ref=e274] [cursor=pointer]:
+                  - /url: test
+                  - img "5 out of 5 stars" [ref=e275]
+                  - heading "This is just a test" [level=3] [ref=e276]
+                  - paragraph [ref=e277]: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                  - generic [ref=e278]:
+                    - generic [ref=e279]:
+                      - figure [ref=e280]:
+                        - img "Profile photo of [TEST] Product Review"
+                      - img "Reviewed on Product Review" [ref=e281]
+                    - paragraph [ref=e282]:
+                      - text: "[TEST] Product Review"
+                      - generic [ref=e283]: 1 year ago
+                - link "5 out of 5 stars awdaw dawdawd Reviewed on Facebook awd 1 year ago" [ref=e284] [cursor=pointer]:
+                  - /url: awd
+                  - img "5 out of 5 stars" [ref=e285]
+                  - heading "awdaw" [level=3] [ref=e286]
+                  - paragraph [ref=e287]: dawdawd
+                  - generic [ref=e288]:
+                    - generic [ref=e289]:
+                      - figure [ref=e290]:
+                        - paragraph [ref=e291]: A
+                      - img "Reviewed on Facebook" [ref=e292]
+                    - paragraph [ref=e293]:
+                      - text: awd
+                      - generic [ref=e294]: 1 year ago
+              - generic [ref=e295]:
+                - link "5 out of 5 stars This is just a test Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Reviewed on Facebook Test 1 year ago" [ref=e296] [cursor=pointer]:
+                  - /url: test
+                  - img "5 out of 5 stars" [ref=e297]
+                  - heading "This is just a test" [level=3] [ref=e298]
+                  - paragraph [ref=e299]: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                  - generic [ref=e300]:
+                    - generic [ref=e301]:
+                      - figure [ref=e302]:
+                        - img "Profile photo of Test"
+                      - img "Reviewed on Facebook" [ref=e303]
+                    - paragraph [ref=e304]:
+                      - text: Test
+                      - generic [ref=e305]: 1 year ago
+                - link "5 out of 5 stars easy to deal with,great products,great prices and quick delivery Oz Sticker have done some orders for me now and everyone of them have been a great success...easy to deal with,great products,great prices and quick delivery. Reviewed on Google Viv Jocumsen 1 year ago" [ref=e306] [cursor=pointer]:
+                  - /url: https://g.co/kgs/ZFMaLbG
+                  - img "5 out of 5 stars" [ref=e307]
+                  - heading "easy to deal with,great products,great prices and quick delivery" [level=3] [ref=e308]
+                  - paragraph [ref=e309]: Oz Sticker have done some orders for me now and everyone of them have been a great success...easy to deal with,great products,great prices and quick delivery.
+                  - generic [ref=e310]:
+                    - generic [ref=e311]:
+                      - figure [ref=e312]:
+                        - img "Profile photo of Viv Jocumsen"
+                      - img "Reviewed on Google" [ref=e313]
+                    - paragraph [ref=e314]:
+                      - text: Viv Jocumsen
+                      - generic [ref=e315]: 1 year ago
+                - link "5 out of 5 stars great delivery and the quality of the product is awesome This was the best shopping experience. Lots of communication about the status of the order, great delivery and the quality of the product is awesome. Will definitely be using this in the future. Reviewed on Google Marc Faggion 1 year ago" [ref=e316] [cursor=pointer]:
+                  - /url: https://g.co/kgs/KSoEP5j
+                  - img "5 out of 5 stars" [ref=e317]
+                  - heading "great delivery and the quality of the product is awesome" [level=3] [ref=e318]
+                  - paragraph [ref=e319]: This was the best shopping experience. Lots of communication about the status of the order, great delivery and the quality of the product is awesome. Will definitely be using this in the future.
+                  - generic [ref=e320]:
+                    - generic [ref=e321]:
+                      - figure [ref=e322]:
+                        - img "Profile photo of Marc Faggion"
+                      - img "Reviewed on Google" [ref=e323]
+                    - paragraph [ref=e324]:
+                      - text: Marc Faggion
+                      - generic [ref=e325]: 1 year ago
+                - link "5 out of 5 stars I loved the quality of the stickers I loved the quality of the stickers i had made,and the great group of guys i go motorcycle riding with loved them to when i passed them all out. I will be placing another order soon for some more. Reviewed on Google Scott Taylor 1 year ago" [ref=e326] [cursor=pointer]:
+                  - /url: https://g.co/kgs/trgCinV
+                  - img "5 out of 5 stars" [ref=e327]
+                  - heading "I loved the quality of the stickers" [level=3] [ref=e328]
+                  - paragraph [ref=e329]: I loved the quality of the stickers i had made,and the great group of guys i go motorcycle riding with loved them to when i passed them all out. I will be placing another order soon for some more.
+                  - generic [ref=e330]:
+                    - generic [ref=e331]:
+                      - figure [ref=e332]:
+                        - img "Profile photo of Scott Taylor"
+                      - img "Reviewed on Google" [ref=e333]
+                    - paragraph [ref=e334]:
+                      - text: Scott Taylor
+                      - generic [ref=e335]: 1 year ago
+              - generic [ref=e336]:
+                - link "5 out of 5 stars finding exactly what I wanted Finding OzSticker on google, navigating their website, finding exactly what I wanted, ordering, receiving and the product itself was all brilliantly smooth. The sample pack that came in the package topped it off. Can't state this aspect enough. Very pleased as it was a trial run. Will be back for more. Thanks Reviewed on Google Dave Hoobz 1 year ago" [ref=e337] [cursor=pointer]:
+                  - /url: https://g.co/kgs/CNTzDMY
+                  - img "5 out of 5 stars" [ref=e338]
+                  - heading "finding exactly what I wanted" [level=3] [ref=e339]
+                  - paragraph [ref=e340]: Finding OzSticker on google, navigating their website, finding exactly what I wanted, ordering, receiving and the product itself was all brilliantly smooth. The sample pack that came in the package topped it off. Can't state this aspect enough. Very pleased as it was a trial run. Will be back for more. Thanks
+                  - generic [ref=e341]:
+                    - generic [ref=e342]:
+                      - figure [ref=e343]:
+                        - img "Profile photo of Dave Hoobz"
+                      - img "Reviewed on Google" [ref=e344]
+                    - paragraph [ref=e345]:
+                      - text: Dave Hoobz
+                      - generic [ref=e346]: 1 year ago
+                - link "5 out of 5 stars Excellent sticker quality, fast turn around Excellent sticker quality, fast turn around and most competitive price I could find in Sydney =) Reviewed on Google iiviivix 1 year ago" [ref=e347] [cursor=pointer]:
+                  - /url: https://g.co/kgs/k5jvucc
+                  - img "5 out of 5 stars" [ref=e348]
+                  - heading "Excellent sticker quality, fast turn around" [level=3] [ref=e349]
+                  - paragraph [ref=e350]: Excellent sticker quality, fast turn around and most competitive price I could find in Sydney =)
+                  - generic [ref=e351]:
+                    - generic [ref=e352]:
+                      - figure [ref=e353]:
+                        - img "Profile photo of iiviivix"
+                      - img "Reviewed on Google" [ref=e354]
+                    - paragraph [ref=e355]:
+                      - text: iiviivix
+                      - generic [ref=e356]: 1 year ago
+                - link "5 out of 5 stars Always on time, and always great quality Oz Sticker printing has been great with our orders. Always on time, and always great quality. Reviewed on Google Nurturing Hearts Support Services 1 year ago" [ref=e357] [cursor=pointer]:
+                  - /url: https://g.co/kgs/oRte1W8
+                  - img "5 out of 5 stars" [ref=e358]
+                  - heading "Always on time, and always great quality" [level=3] [ref=e359]
+                  - paragraph [ref=e360]: Oz Sticker printing has been great with our orders. Always on time, and always great quality.
+                  - generic [ref=e361]:
+                    - generic [ref=e362]:
+                      - figure [ref=e363]:
+                        - img "Profile photo of Nurturing Hearts Support Services"
+                      - img "Reviewed on Google" [ref=e364]
+                    - paragraph [ref=e365]:
+                      - text: Nurturing Hearts Support Services
+                      - generic [ref=e366]: 1 year ago
+                - link "5 out of 5 stars OzSticker's quality, service, and reliability OzStickerPrinting has been our go-to for art sticker printing. We've used their standard stickers for various projects and been consistently satisfied. Recently, we decided to upgrade to vinyl stickers for a more durable and waterproof option. The results were fantastic. The ordering process was straightforward, with a quick turnaround for proofs. Once approved, our order was shipped promptly and arrived on time. We're impressed with OzSticker's quality, service, and reliability. Reviewed on Google Catwalk Australia 1 year ago" [ref=e367] [cursor=pointer]:
+                  - /url: https://g.co/kgs/gBngYwn
+                  - img "5 out of 5 stars" [ref=e368]
+                  - heading "OzSticker's quality, service, and reliability" [level=3] [ref=e369]
+                  - paragraph [ref=e370]: OzStickerPrinting has been our go-to for art sticker printing. We've used their standard stickers for various projects and been consistently satisfied. Recently, we decided to upgrade to vinyl stickers for a more durable and waterproof option. The results were fantastic. The ordering process was straightforward, with a quick turnaround for proofs. Once approved, our order was shipped promptly and arrived on time. We're impressed with OzSticker's quality, service, and reliability.
+                  - generic [ref=e371]:
+                    - generic [ref=e372]:
+                      - figure [ref=e373]:
+                        - img "Profile photo of Catwalk Australia"
+                      - img "Reviewed on Google" [ref=e374]
+                    - paragraph [ref=e375]:
+                      - text: Catwalk Australia
+                      - generic [ref=e376]: 1 year ago
+              - generic [ref=e377]:
+                - link "5 out of 5 stars Lightening fast shipping and eye popping high quality vinyl bumper stickers!! How could you go wrong? Reviewed on Google Mick Tinson 1 year ago" [ref=e378] [cursor=pointer]:
+                  - /url: https://g.co/kgs/GcFSmuF
+                  - img "5 out of 5 stars" [ref=e379]
+                  - heading [level=3]
+                  - paragraph [ref=e380]: Lightening fast shipping and eye popping high quality vinyl bumper stickers!! How could you go wrong?
+                  - generic [ref=e381]:
+                    - generic [ref=e382]:
+                      - figure [ref=e383]:
+                        - img "Profile photo of Mick Tinson"
+                      - img "Reviewed on Google" [ref=e384]
+                    - paragraph [ref=e385]:
+                      - text: Mick Tinson
+                      - generic [ref=e386]: 1 year ago
+                - link "5 out of 5 stars I used this company for the first time to print 2000 stickers recently and was very impressed with their professional customer service, speedy delivery and professional printing quality. Highly recommended and would definitely come back. Thank you team! Reviewed on Google Joyce M Nguyen 1 year ago" [ref=e387] [cursor=pointer]:
+                  - /url: https://g.co/kgs/oDaH2aV
+                  - img "5 out of 5 stars" [ref=e388]
+                  - heading [level=3]
+                  - paragraph [ref=e389]: I used this company for the first time to print 2000 stickers recently and was very impressed with their professional customer service, speedy delivery and professional printing quality. Highly recommended and would definitely come back. Thank you team!
+                  - generic [ref=e390]:
+                    - generic [ref=e391]:
+                      - figure [ref=e392]:
+                        - img "Profile photo of Joyce M Nguyen"
+                      - img "Reviewed on Google" [ref=e393]
+                    - paragraph [ref=e394]:
+                      - text: Joyce M Nguyen
+                      - generic [ref=e395]: 1 year ago
+                - link "5 out of 5 stars Amazing quality , top notch customer service, easy reordering Reviewed on Google Kyle Wainman 1 year ago" [ref=e396] [cursor=pointer]:
+                  - /url: https://g.co/kgs/v8wqiuw
+                  - img "5 out of 5 stars" [ref=e397]
+                  - heading [level=3]
+                  - paragraph [ref=e398]: Amazing quality , top notch customer service, easy reordering
+                  - generic [ref=e399]:
+                    - generic [ref=e400]:
+                      - figure [ref=e401]:
+                        - img "Profile photo of Kyle Wainman"
+                      - img "Reviewed on Google" [ref=e402]
+                    - paragraph [ref=e403]:
+                      - text: Kyle Wainman
+                      - generic [ref=e404]: 1 year ago
+                - link "5 out of 5 stars We use Oz sticker printing for our stickers and swing tags at The Flower Girl. They are so prompt with replies and sending our order. Great quality and very well priced. Reviewed on Google Steph B 1 year ago" [ref=e405] [cursor=pointer]:
+                  - /url: https://g.co/kgs/KYikNrY
+                  - img "5 out of 5 stars" [ref=e406]
+                  - heading [level=3]
+                  - paragraph [ref=e407]: We use Oz sticker printing for our stickers and swing tags at The Flower Girl. They are so prompt with replies and sending our order. Great quality and very well priced.
+                  - generic [ref=e408]:
+                    - generic [ref=e409]:
+                      - figure [ref=e410]:
+                        - img "Profile photo of Steph B"
+                      - img "Reviewed on Google" [ref=e411]
+                    - paragraph [ref=e412]:
+                      - text: Steph B
+                      - generic [ref=e413]: 1 year ago
+              - generic [ref=e414]:
+                - link "5 out of 5 stars Brilliant service Brilliant service. Super fast shipping. Will be a repeat customer for sure. Reviewed on Trustpilot Karen Clark 3 years ago" [ref=e415] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/6299bed5d55730956309e2a4
+                  - img "5 out of 5 stars" [ref=e416]
+                  - heading "Brilliant service" [level=3] [ref=e417]
+                  - paragraph [ref=e418]: Brilliant service. Super fast shipping. Will be a repeat customer for sure.
+                  - generic [ref=e419]:
+                    - generic [ref=e420]:
+                      - figure [ref=e421]:
+                        - paragraph [ref=e422]: KC
+                      - img "Reviewed on Trustpilot" [ref=e423]
+                    - paragraph [ref=e424]:
+                      - text: Karen Clark
+                      - generic [ref=e425]: 3 years ago
+                - link "5 out of 5 stars Great quality product Great quality product, seemless ordering and review process, good price and fast delivery. Very happy repeat customer. Reviewed on Trustpilot Tim McGrath 3 years ago" [ref=e426] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/62038d2bbc5a51af69bcafa5
+                  - img "5 out of 5 stars" [ref=e427]
+                  - heading "Great quality product" [level=3] [ref=e428]
+                  - paragraph [ref=e429]: Great quality product, seemless ordering and review process, good price and fast delivery. Very happy repeat customer.
+                  - generic [ref=e430]:
+                    - generic [ref=e431]:
+                      - figure [ref=e432]:
+                        - paragraph [ref=e433]: TM
+                      - img "Reviewed on Trustpilot" [ref=e434]
+                    - paragraph [ref=e435]:
+                      - text: Tim McGrath
+                      - generic [ref=e436]: 3 years ago
+                - link "5 out of 5 stars Will defn buy from again Very quick, high quality and great value Reviewed on Trustpilot Leo Tiberious 3 years ago" [ref=e437] [cursor=pointer]:
+                  - /url: https://www.trustpilot.com/reviews/62023118bc5a51af69bb72c5
+                  - img "5 out of 5 stars" [ref=e438]
+                  - heading "Will defn buy from again" [level=3] [ref=e439]
+                  - paragraph [ref=e440]: Very quick, high quality and great value
+                  - generic [ref=e441]:
+                    - generic [ref=e442]:
+                      - figure [ref=e443]:
+                        - paragraph [ref=e444]: LT
+                      - img "Reviewed on Trustpilot" [ref=e445]
+                    - paragraph [ref=e446]:
+                      - text: Leo Tiberious
+                      - generic [ref=e447]: 3 years ago
+                - link "5 out of 5 stars Provided quality customer support. They saw that my file wasn’t the best possible quality, so they offered to fixed it which they did an amazing job! Returning customer Reviewed on Google Daniel Lewis 4 years ago" [ref=e448] [cursor=pointer]:
+                  - /url: https://maps.app.goo.gl/8DAm8zJbnMa7Y2xx8
+                  - img "5 out of 5 stars" [ref=e449]
+                  - heading [level=3]
+                  - paragraph [ref=e450]: Provided quality customer support. They saw that my file wasn’t the best possible quality, so they offered to fixed it which they did an amazing job! Returning customer
+                  - generic [ref=e451]:
+                    - generic [ref=e452]:
+                      - figure [ref=e453]:
+                        - img "Profile photo of Daniel Lewis"
+                      - img "Reviewed on Google" [ref=e454]
+                    - paragraph [ref=e455]:
+                      - text: Daniel Lewis
+                      - generic [ref=e456]: 4 years ago
+              - generic [ref=e457]:
+                - link "5 out of 5 stars Amazing fast service, great communication and the team were happy to help me with my resolution issues I was having. Great team, couldn't recommend enough! Positive Responsiveness, Quality, Professionalism, Value Reviewed on Google Jade Villareal 4 years ago" [ref=e458] [cursor=pointer]:
+                  - /url: https://maps.app.goo.gl/f2Z8BwxFSzC72BC56
+                  - img "5 out of 5 stars" [ref=e459]
+                  - heading [level=3]
+                  - paragraph [ref=e460]: Amazing fast service, great communication and the team were happy to help me with my resolution issues I was having. Great team, couldn't recommend enough! Positive Responsiveness, Quality, Professionalism, Value
+                  - generic [ref=e461]:
+                    - generic [ref=e462]:
+                      - figure [ref=e463]:
+                        - img "Profile photo of Jade Villareal"
+                      - img "Reviewed on Google" [ref=e464]
+                    - paragraph [ref=e465]:
+                      - text: Jade Villareal
+                      - generic [ref=e466]: 4 years ago
+                - link "5 out of 5 stars Thank you for my business logo stickers very efficient and easy to deal with Will order again. Positive Quality, Value Reviewed on Google Zena Abbouchi 4 years ago" [ref=e467] [cursor=pointer]:
+                  - /url: https://maps.app.goo.gl/9F9uEKmDfggr6Nau7
+                  - img "5 out of 5 stars" [ref=e468]
+                  - heading [level=3]
+                  - paragraph [ref=e469]: Thank you for my business logo stickers very efficient and easy to deal with Will order again. Positive Quality, Value
+                  - generic [ref=e470]:
+                    - generic [ref=e471]:
+                      - figure [ref=e472]:
+                        - img "Profile photo of Zena Abbouchi"
+                      - img "Reviewed on Google" [ref=e473]
+                    - paragraph [ref=e474]:
+                      - text: Zena Abbouchi
+                      - generic [ref=e475]: 4 years ago
+                - link "5 out of 5 stars Brilliant company to work with. They are now my go to printer for stickers. Quality and price is really good and their delivery to WA was so much quicker than you would expect. highly recommended to deal with. Positive Quality, Professionalism, Value Reviewed on Google David Woodhead 4 years ago" [ref=e476] [cursor=pointer]:
+                  - /url: https://maps.app.goo.gl/yCNXn5QGzJEo4BLM8
+                  - img "5 out of 5 stars" [ref=e477]
+                  - heading [level=3]
+                  - paragraph [ref=e478]: Brilliant company to work with. They are now my go to printer for stickers. Quality and price is really good and their delivery to WA was so much quicker than you would expect. highly recommended to deal with. Positive Quality, Professionalism, Value
+                  - generic [ref=e479]:
+                    - generic [ref=e480]:
+                      - figure [ref=e481]:
+                        - img "Profile photo of David Woodhead"
+                      - img "Reviewed on Google" [ref=e482]
+                    - paragraph [ref=e483]:
+                      - text: David Woodhead
+                      - generic [ref=e484]: 4 years ago
+                - link "5 out of 5 stars Really great products, fast turnaround and excellent communication. I had a few questions about logo stickers which were answered promptly and I had them delivered within a week. Will use again :) Positive Responsiveness, Quality, Professionalism, Value Reviewed on Google Melodee Malazarte 4 years ago" [ref=e485] [cursor=pointer]:
+                  - /url: https://maps.app.goo.gl/BNtnKynqSPH4gCQW9
+                  - img "5 out of 5 stars" [ref=e486]
+                  - heading [level=3]
+                  - paragraph [ref=e487]: Really great products, fast turnaround and excellent communication. I had a few questions about logo stickers which were answered promptly and I had them delivered within a week. Will use again :) Positive Responsiveness, Quality, Professionalism, Value
+                  - generic [ref=e488]:
+                    - generic [ref=e489]:
+                      - figure [ref=e490]:
+                        - img "Profile photo of Melodee Malazarte"
+                      - img "Reviewed on Google" [ref=e491]
+                    - paragraph [ref=e492]:
+                      - text: Melodee Malazarte
+                      - generic [ref=e493]: 4 years ago
+            - generic:
+              - button "Previous slide"
+              - button "Next slide" [ref=e494] [cursor=pointer]
+            - generic [ref=e495]:
+              - link "Go to slide 1" [ref=e496] [cursor=pointer]:
+                - /url: javascript:;
+              - link "Go to slide 2" [ref=e497] [cursor=pointer]:
+                - /url: javascript:;
+              - link "Go to slide 3" [ref=e498] [cursor=pointer]:
+                - /url: javascript:;
+              - link "Go to slide 4" [ref=e499] [cursor=pointer]:
+                - /url: javascript:;
+              - link "Go to slide 5" [ref=e500] [cursor=pointer]:
+                - /url: javascript:;
+              - link "Go to slide 6" [ref=e501] [cursor=pointer]:
+                - /url: javascript:;
+        - generic [ref=e502]:
+          - heading "Why Choose OzStickerPrinting for Custom Stickers" [level=2] [ref=e503]:
+            - text: Why Choose OzStickerPrinting
+            - text: for Custom Stickers
+          - generic [ref=e504]:
+            - generic [ref=e505]:
+              - heading "Easy Online Ordering" [level=3] [ref=e506]
+              - paragraph [ref=e507]: Order stickers online in minutes with our streamlined checkout. Pay securely via PayPal, credit card, or bank transfer.
+            - generic [ref=e508]:
+              - heading "Free Artwork Setup" [level=3] [ref=e509]
+              - paragraph [ref=e510]: No design experience? No worries. Send your file—we’ll adjust size, layout, and shape to fit your needs. Free for basic designs.
+            - generic [ref=e511]:
+              - heading "Free Proofing & Shipping" [level=3] [ref=e512]
+              - paragraph [ref=e513]: Enjoy FREE online proofs before printing and free shipping on selected products. Delivered fast, Australia-wide.
+            - generic [ref=e514]:
+              - heading "Save More with Bulk Printing" [level=3] [ref=e515]
+              - paragraph [ref=e516]: The more you order, the more you save! Enjoy budget-friendly rates for bulk sticker printing without compromising quality.
+            - generic [ref=e517]:
+              - heading "Sample Pack" [level=3] [ref=e518]
+              - paragraph [ref=e519]: Order a sample pack to explore materials and finishes. Ideal for new customers or product testing before printing large quantities.
+            - generic [ref=e520]:
+              - heading "Rewards Program" [level=3] [ref=e521]
+              - paragraph [ref=e522]: Earn loyalty points every time you order, and use them to save on future purchases of custom stickers and labels.
+  - contentinfo [ref=e523]:
+    - generic [ref=e524]:
+      - generic [ref=e525]:
+        - link "OzStickerPrinting" [ref=e527] [cursor=pointer]:
+          - /url: /
+          - img "OzStickerPrinting" [ref=e528]
+        - generic [ref=e529]:
+          - generic [ref=e530]:
+            - text: 02 8006 5177
+            - link "info@ozstickerprinting.com" [ref=e531] [cursor=pointer]:
+              - /url: mailto:info@ozstickerprinting.com
+            - text: 9:00AM ~ 6:00PM
+          - generic [ref=e532]:
+            - text: Level 13 Suite 1A
+            - text: 465 Victoria Ave, Chatswood NSW
+            - text: "2067"
+        - generic [ref=e533]:
+          - link "facebook icon" [ref=e534] [cursor=pointer]:
+            - /url: https://www.facebook.com/ozstickerprinting/
+            - img "facebook icon" [ref=e535]
+          - link "twitter icon" [ref=e536] [cursor=pointer]:
+            - /url: https://x.com/OzStickerPrint
+            - img "twitter icon" [ref=e537]
+          - link "youtube icon" [ref=e538] [cursor=pointer]:
+            - /url: https://www.youtube.com/@ozstickerprinting
+            - img "youtube icon" [ref=e539]
+          - link "pinterest icon" [ref=e540] [cursor=pointer]:
+            - /url: https://www.pinterest.com.au/ozstickerprinting
+            - img "pinterest icon" [ref=e541]
+          - link "instagram icon" [ref=e542] [cursor=pointer]:
+            - /url: https://www.instagram.com/ozstickerprinting/
+            - img "instagram icon" [ref=e543]
+          - link "tiktok icon" [ref=e544] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@ozstickerprinting
+            - img "tiktok icon" [ref=e545]
+      - generic [ref=e546]:
+        - generic [ref=e547]:
+          - heading "My Account" [level=3] [ref=e548]
+          - list [ref=e550]:
+            - listitem [ref=e551]:
+              - link "Sign In" [ref=e552] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=e553]:
+              - link "Register" [ref=e554] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem
+            - listitem
+          - heading "Support" [level=3] [ref=e555]
+          - list [ref=e557]:
+            - listitem [ref=e558]:
+              - link "News" [ref=e559] [cursor=pointer]:
+                - /url: /user-guide/latest-news
+            - listitem [ref=e560]:
+              - link "FAQ" [ref=e561] [cursor=pointer]:
+                - /url: /user-guide/faq
+            - listitem [ref=e562]:
+              - link "Blog" [ref=e563] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e564]:
+              - link "Stories" [ref=e565] [cursor=pointer]:
+                - /url: /success-stories
+            - listitem [ref=e566]:
+              - link "Uses" [ref=e567] [cursor=pointer]:
+                - /url: /uses
+            - listitem [ref=e568]:
+              - link "Contact Us" [ref=e569] [cursor=pointer]:
+                - /url: javascript://;
+        - generic [ref=e570]:
+          - heading "User Guide" [level=3] [ref=e571]
+          - list [ref=e573]:
+            - listitem [ref=e574]:
+              - link "Order" [ref=e575] [cursor=pointer]:
+                - /url: /user-guide/order-delivery?page=HowToOrder
+            - listitem [ref=e576]:
+              - link "Artwork Guide" [ref=e577] [cursor=pointer]:
+                - /url: /user-guide/artwork-guide
+            - listitem [ref=e578]:
+              - link "Payment" [ref=e579] [cursor=pointer]:
+                - /url: /user-guide/order-delivery#paymentMethod
+            - listitem [ref=e580]:
+              - link "Delivery" [ref=e581] [cursor=pointer]:
+                - /url: /user-guide/order-delivery?page=Delivery
+          - heading "Tools" [level=3] [ref=e582]
+          - list [ref=e584]:
+            - listitem [ref=e585]:
+              - link "Lettering Designer" [ref=e586] [cursor=pointer]:
+                - /url: /vinyl-lettering-designer
+        - generic [ref=e587]:
+          - heading "Products" [level=3] [ref=e588]
+          - list [ref=e590]:
+            - listitem [ref=e591]:
+              - link "Paper Stickers" [ref=e592] [cursor=pointer]:
+                - /url: /stickers/paper
+            - listitem [ref=e593]:
+              - link "Vinyl Stickers" [ref=e594] [cursor=pointer]:
+                - /url: /stickers/vinyl
+            - listitem [ref=e595]:
+              - link "Special Stickers" [ref=e596] [cursor=pointer]:
+                - /url: /stickers/special
+            - listitem [ref=e597]:
+              - link "Die Cut Stickers" [ref=e598] [cursor=pointer]:
+                - /url: /stickers/die-cut
+            - listitem [ref=e599]:
+              - link "Kiss Cut Stickers" [ref=e600] [cursor=pointer]:
+                - /url: /stickers/kiss-cut
+            - listitem [ref=e601]:
+              - link "Sheet Stickers" [ref=e602] [cursor=pointer]:
+                - /url: /stickers/sheet
+            - listitem [ref=e603]:
+              - link "Roll Stickers" [ref=e604] [cursor=pointer]:
+                - /url: /stickers/roll
+            - listitem [ref=e605]:
+              - link "Business Cards" [ref=e606] [cursor=pointer]:
+                - /url: /business-cards
+            - listitem [ref=e607]:
+              - link "Swing Tags" [ref=e608] [cursor=pointer]:
+                - /url: /swing-tags
+    - generic [ref=e610]:
+      - generic [ref=e611]: Copyright © 2006-2025. All Rights Reserved.
+      - generic [ref=e612]:
+        - link "Terms of Service" [ref=e613] [cursor=pointer]:
+          - /url: /terms-and-condition
+        - link "Privacy Policy" [ref=e614] [cursor=pointer]:
+          - /url: /privacy-policy
+        - link "Site Map" [ref=e615] [cursor=pointer]:
+          - /url: /sitemap
+    - generic [ref=e616]:
+      - navigation [ref=e617] [cursor=pointer]:
+        - link "Contact Us" [ref=e618]:
+          - /url: javascript://;
+      - generic [ref=e619]:
+        - button [ref=e620] [cursor=pointer]:
+          - img [ref=e621]
+        - heading "New Enquiry" [level=3] [ref=e624]
+        - generic [ref=e626]:
+          - generic [ref=e627]:
+            - generic [ref=e628]:
+              - generic [ref=e630]: Type
+              - generic [ref=e631] [cursor=pointer]:
+                - combobox "Select" [ref=e632]:
+                  - option [selected]
+                - generic [ref=e633]: Select
+                - list:
+                  - listitem [ref=e634]: Product
+                  - listitem [ref=e635]: Artwork
+                  - listitem [ref=e636]: Payment
+                  - listitem [ref=e637]: Delivery/Turnaround Time
+                  - listitem [ref=e638]: Exchange/Refund/Cancellation
+                  - listitem [ref=e639]: Registration/Membership
+                  - listitem [ref=e640]: Others
+                - emphasis
+            - generic [ref=e641]:
+              - generic [ref=e643]: Name
+              - textbox "Name" [ref=e644]
+            - generic [ref=e645]:
+              - generic [ref=e647]: Email
+              - textbox "Email" [ref=e648]
+            - textbox "Please write down what you want to ask." [ref=e651]:
+              - /placeholder: "      Please write down what you want to ask."
+          - generic [ref=e652]:
+            - generic [ref=e654] [cursor=pointer]: Attach File
+            - generic [ref=e655]:
+              - button "Cancel" [ref=e656] [cursor=pointer]
+              - button "Send Enquiry" [ref=e657] [cursor=pointer]
+    - link "scroll up":
+      - /url: javascript:;
+      - img "scroll up" [ref=e658] [cursor=pointer]
+```
